@@ -1,0 +1,7 @@
+madhephaestus/ESP32Encoder@^0.11.7
+bblanchon/ArduinoJson@^7.4.2
+bogde/HX711@^0.7.5
+lvgl/lvgl@8.3.11
+bodmer/TFT_eSPI@^2.5.43
+waspinator/AccelStepper@^1.64
+esphome/ESPAsyncWebServer-esphome@^3.3.0
